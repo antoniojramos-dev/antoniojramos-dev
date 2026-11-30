@@ -3,14 +3,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:2563EB&height=220&section=header&text=Antônio%20Ramos&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20%7C%20UI%2FUX%20%7C%20Engenharia%20da%20Computação&descAlignY=60&descSize=16&descColor=9CA3AF" width="100%" alt="Banner" />
 
 <a href="https://github.com/antoniojramos-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Frontend+Developer;UI%2FUX+Design+%26+Prototipação;React+%2B+Python;Engenharia+da+Computação+%40+CEUMA" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Frontend+Developer;UI%2FUX+Design+%26+Prototipa%C3%A7%C3%A3o;React+%2B+Python;Engenharia+da+Computa%C3%A7%C3%A3o+%40+CEUMA" alt="Typing animation" />
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Frontend-2563EB?style=for-the-badge&logo=react&logoColor=white" />
 <img src="https://img.shields.io/badge/UI%2FUX-0A0A0A?style=for-the-badge&logo=figma&logoColor=3B82F6" />
-<img src="https://img.shields.io/badge/São_Luís-MA-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=3B82F6" />
+<img src="https://img.shields.io/badge/S%C3%A3o_Lu%C3%ADs%2C_MA-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=3B82F6" />
 
 </div>
 
@@ -31,9 +31,9 @@ Trabalho na ponte entre o design e o código: da prototipação à interface fun
 <img src="https://img.shields.io/badge/React-0A0A0A?style=for-the-badge&logo=react&logoColor=3B82F6" />
 <img src="https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=3B82F6" />
 <img src="https://img.shields.io/badge/UI%2FUX_Design-0A0A0A?style=for-the-badge&logoColor=3B82F6" />
-<img src="https://img.shields.io/badge/Prototipação-0A0A0A?style=for-the-badge&logoColor=3B82F6" />
+<img src="https://img.shields.io/badge/Prototipa%C3%A7%C3%A3o-0A0A0A?style=for-the-badge&logoColor=3B82F6" />
 <img src="https://img.shields.io/badge/Desenvolvimento_Front--end-0A0A0A?style=for-the-badge&logoColor=3B82F6" />
-<img src="https://img.shields.io/badge/Lógica_de_Programação-0A0A0A?style=for-the-badge&logoColor=3B82F6" />
+<img src="https://img.shields.io/badge/L%C3%B3gica_de_Programa%C3%A7%C3%A3o-0A0A0A?style=for-the-badge&logoColor=3B82F6" />
 
 </div>
 
@@ -75,26 +75,6 @@ Trabalho na ponte entre o design e o código: da prototipação à interface fun
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=antoniojramos-dev&bg_color=0A0A0A&color=9CA3AF&line=3B82F6&point=FFFFFF&area=true&area_color=2563EB&hide_border=true" width="95%" />
-
-</div>
-
----
-
-## 🏆 Troféus
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=antoniojramos-dev&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" />
-
-</div>
-
----
-
-## 🐍 Contribuições
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/antoniojramos-dev/antoniojramos-dev/output/github-snake.svg" alt="Snake animation" width="100%" />
 
 </div>
 
